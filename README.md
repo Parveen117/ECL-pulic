@@ -3,6 +3,14 @@
 <!-- latest-research-navigation:start -->
 **[Ordered history before commit — SH-1 extension](docs/HISTORY_CLOSURE.md)**. An exact opt-in gate rejects a different commutator even when the legacy detector's sampled coordinates, phases and orientations agree; absent mandatory history yields HOLD. Existing closure failures cannot be overridden. Literal versus freely reduced history is an explicit contract. `PYTHONPATH=src python -B -m ecl.history_closure`. This is not source authentication or external authorization.
 
+<!-- application-interpretation:start -->
+**One unified theory; this repository is a specialized application.** This repository specializes the Recognition Kernel Framework in closure-aware event certification. For the major branches of the mathematical theory, foundational definitions, theorems and their proofs, start with [Publications](https://github.com/Parveen117/Publications/blob/main/README.md) and the [Recognition Kernel Framework](https://github.com/Parveen117/Recognition-Kernel-Framework/blob/main/README.md). The application is a bridge to a particular problem, not a separate foundational theory.
+
+**Mathematical interpretation.** In the framework's proposed ontology, relations and change are primary descriptions: zero acts as a cut (a distinction), and the observer's recognition map determines which distinctions are visible. A complementary residue can preserve information omitted by that map. An event is not certified solely by returning to an expected state. The path can retain ordered distinctions that sampled coordinates, phases and orientation omit; a closure rule can require that the declared history has actually been supported.
+
+**Logical causality and evidence.** Logical causality means that an admissible recognition or proof transition depends on its required prior distinctions and evidence; this need not assume a physical clock. The [history-aware closure gate](docs/HISTORY_CLOSURE.md) tests this distinction without overriding an existing rejection. Its logical causality concerns prerequisites for a valid commitment, not physical event timing, source authenticity or external authorization. Exact proofs and executable certificates establish the stated mathematical or computational claims; empirical validation is a separate gate.
+<!-- application-interpretation:end -->
+
 
 **Company vision — Celextrix Private Limited:** [A coherence-based civilization](https://github.com/Parveen117/Parveen117/blob/main/VISION.md). This vision grows from the framework's existing mathematical results, documented physics models, executable trust certificates and applications. [Working foundations, reproduction and the path to engineering](https://github.com/Parveen117/Parveen117/blob/main/VISION.md#working-foundations-today) · Read the evidence as well as the future scenes.
 
