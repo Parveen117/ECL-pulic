@@ -1,6 +1,8 @@
 # ECL: Closure-Aware Event Certification Framework
 
 <!-- latest-research-navigation:start -->
+**[Ordered history before commit — SH-1 extension](docs/HISTORY_CLOSURE.md)**. An exact opt-in gate rejects a different commutator even when the legacy detector's sampled coordinates, phases and orientations agree; absent mandatory history yields HOLD. Existing closure failures cannot be overridden. Literal versus freely reduced history is an explicit contract. `PYTHONPATH=src python -B -m ecl.history_closure`. This is not source authentication or external authorization.
+
 
 **Company vision — Celextrix Private Limited:** [A coherence-based civilization](https://github.com/Parveen117/Parveen117/blob/main/VISION.md). This vision grows from the framework's existing mathematical results, documented physics models, executable trust certificates and applications. [Working foundations, reproduction and the path to engineering](https://github.com/Parveen117/Parveen117/blob/main/VISION.md#working-foundations-today) · Read the evidence as well as the future scenes.
 

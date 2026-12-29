@@ -1,0 +1,18 @@
+name: Ordered history closure
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  exact:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - env:
+          PYTHONPATH: src
+        run: |
+          python -B -m unittest discover -s tests -p test_history_closure.py -v
+          python -B -m ecl.history_closure > /tmp/history-closure.json
+          diff -u docs/HISTORY_CLOSURE_CERTIFICATE.json /tmp/history-closure.json

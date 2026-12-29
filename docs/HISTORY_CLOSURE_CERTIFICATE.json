@@ -1,0 +1,426 @@
+[
+  {
+    "base_certificate": {
+      "certificate_hash": "4f8fa0e40e8208ef1ee40afd676539f64fe73a8f76ccd51966bc7471ba88198d",
+      "classification": "COMMIT",
+      "closure_before_commit": true,
+      "component_pass": {
+        "max_normalized_defect": true,
+        "phase_lock_rms": true,
+        "rupture_rms": true,
+        "rupture_supremum": true,
+        "topology_mismatch": true
+      },
+      "limitations": [
+        "Metrics are defined by this repository and require external validation for broader claims.",
+        "The certificate hash is a content fingerprint, not a digital signature or trusted timestamp.",
+        "Passing thresholds does not establish physical validity, safety, legal priority, or production readiness."
+      ],
+      "metrics": {
+        "closure_defect_l2": 0.0,
+        "closure_defect_rms": 0.0,
+        "error_vector": {
+          "normalized_closure_defect": 0.0,
+          "phase_lock_residual": 0.0,
+          "seam_rupture_rms": 0.0,
+          "seam_rupture_supremum": 0.0,
+          "topology_mismatch": 0.0
+        },
+        "expected_winding": 0,
+        "max_normalized_defect": 0.0,
+        "observed_winding": 0,
+        "orientation_mismatch_rate": 0.0,
+        "phase_lock_rms": 0.0,
+        "rupture_rms": 0.0,
+        "rupture_supremum": 0.0,
+        "sample_count": 5,
+        "topology_mismatch": 0.0,
+        "winding_mismatch": 0
+      },
+      "object": "ECL Advanced Closure Certificate",
+      "rule": "closure-before-commit",
+      "sample_digest": "029d98005bcf729e48b8cfe5d3c2bc6a05de644116535098451e6ab8bdbd1c6d",
+      "thresholds": {
+        "hold_multiplier": 1.5,
+        "max_normalized_defect": 0.05,
+        "phase_lock_rms": 0.05,
+        "rupture_rms": 0.025,
+        "rupture_supremum": 0.05,
+        "topology_mismatch": 0.0
+      },
+      "version": "0.2.0"
+    },
+    "certificate_hash": "f72add45986fb794b0ee95feceab009660829c369b4f9769797332575a2d7c03",
+    "classification": "COMMIT",
+    "closure_before_commit": true,
+    "expected": [
+      1,
+      2,
+      -1,
+      -2
+    ],
+    "expected_reduced": [
+      1,
+      2,
+      -1,
+      -2
+    ],
+    "history_status": "MATCH",
+    "observed": [
+      1,
+      2,
+      -1,
+      -2
+    ],
+    "observed_reduced": [
+      1,
+      2,
+      -1,
+      -2
+    ],
+    "schema": "ecl-history-closure/1",
+    "signs": [
+      -1,
+      -1
+    ],
+    "target": "literal"
+  },
+  {
+    "base_certificate": {
+      "certificate_hash": "4f8fa0e40e8208ef1ee40afd676539f64fe73a8f76ccd51966bc7471ba88198d",
+      "classification": "COMMIT",
+      "closure_before_commit": true,
+      "component_pass": {
+        "max_normalized_defect": true,
+        "phase_lock_rms": true,
+        "rupture_rms": true,
+        "rupture_supremum": true,
+        "topology_mismatch": true
+      },
+      "limitations": [
+        "Metrics are defined by this repository and require external validation for broader claims.",
+        "The certificate hash is a content fingerprint, not a digital signature or trusted timestamp.",
+        "Passing thresholds does not establish physical validity, safety, legal priority, or production readiness."
+      ],
+      "metrics": {
+        "closure_defect_l2": 0.0,
+        "closure_defect_rms": 0.0,
+        "error_vector": {
+          "normalized_closure_defect": 0.0,
+          "phase_lock_residual": 0.0,
+          "seam_rupture_rms": 0.0,
+          "seam_rupture_supremum": 0.0,
+          "topology_mismatch": 0.0
+        },
+        "expected_winding": 0,
+        "max_normalized_defect": 0.0,
+        "observed_winding": 0,
+        "orientation_mismatch_rate": 0.0,
+        "phase_lock_rms": 0.0,
+        "rupture_rms": 0.0,
+        "rupture_supremum": 0.0,
+        "sample_count": 5,
+        "topology_mismatch": 0.0,
+        "winding_mismatch": 0
+      },
+      "object": "ECL Advanced Closure Certificate",
+      "rule": "closure-before-commit",
+      "sample_digest": "029d98005bcf729e48b8cfe5d3c2bc6a05de644116535098451e6ab8bdbd1c6d",
+      "thresholds": {
+        "hold_multiplier": 1.5,
+        "max_normalized_defect": 0.05,
+        "phase_lock_rms": 0.05,
+        "rupture_rms": 0.025,
+        "rupture_supremum": 0.05,
+        "topology_mismatch": 0.0
+      },
+      "version": "0.2.0"
+    },
+    "certificate_hash": "0bb22b496f827e1f8df60b7c69f0303d4b3aa8e8357bf228a8dc2c55f9a8090c",
+    "classification": "REJECT",
+    "closure_before_commit": false,
+    "expected": [
+      1,
+      2,
+      -1,
+      -2
+    ],
+    "expected_reduced": [
+      1,
+      2,
+      -1,
+      -2
+    ],
+    "history_status": "ORDER_MISMATCH",
+    "observed": [
+      2,
+      1,
+      -2,
+      -1
+    ],
+    "observed_reduced": [
+      2,
+      1,
+      -2,
+      -1
+    ],
+    "schema": "ecl-history-closure/1",
+    "signs": [
+      -1,
+      -1
+    ],
+    "target": "reduced"
+  },
+  {
+    "base_certificate": {
+      "certificate_hash": "4f8fa0e40e8208ef1ee40afd676539f64fe73a8f76ccd51966bc7471ba88198d",
+      "classification": "COMMIT",
+      "closure_before_commit": true,
+      "component_pass": {
+        "max_normalized_defect": true,
+        "phase_lock_rms": true,
+        "rupture_rms": true,
+        "rupture_supremum": true,
+        "topology_mismatch": true
+      },
+      "limitations": [
+        "Metrics are defined by this repository and require external validation for broader claims.",
+        "The certificate hash is a content fingerprint, not a digital signature or trusted timestamp.",
+        "Passing thresholds does not establish physical validity, safety, legal priority, or production readiness."
+      ],
+      "metrics": {
+        "closure_defect_l2": 0.0,
+        "closure_defect_rms": 0.0,
+        "error_vector": {
+          "normalized_closure_defect": 0.0,
+          "phase_lock_residual": 0.0,
+          "seam_rupture_rms": 0.0,
+          "seam_rupture_supremum": 0.0,
+          "topology_mismatch": 0.0
+        },
+        "expected_winding": 0,
+        "max_normalized_defect": 0.0,
+        "observed_winding": 0,
+        "orientation_mismatch_rate": 0.0,
+        "phase_lock_rms": 0.0,
+        "rupture_rms": 0.0,
+        "rupture_supremum": 0.0,
+        "sample_count": 5,
+        "topology_mismatch": 0.0,
+        "winding_mismatch": 0
+      },
+      "object": "ECL Advanced Closure Certificate",
+      "rule": "closure-before-commit",
+      "sample_digest": "029d98005bcf729e48b8cfe5d3c2bc6a05de644116535098451e6ab8bdbd1c6d",
+      "thresholds": {
+        "hold_multiplier": 1.5,
+        "max_normalized_defect": 0.05,
+        "phase_lock_rms": 0.05,
+        "rupture_rms": 0.025,
+        "rupture_supremum": 0.05,
+        "topology_mismatch": 0.0
+      },
+      "version": "0.2.0"
+    },
+    "certificate_hash": "4b48e4cf8877e3a96d36b3c9f4d5ad55af5188e2efeb4d68bee975feb28835b6",
+    "classification": "HOLD",
+    "closure_before_commit": false,
+    "expected": [
+      1,
+      2,
+      -1,
+      -2
+    ],
+    "expected_reduced": [
+      1,
+      2,
+      -1,
+      -2
+    ],
+    "history_status": "MISSING_HISTORY",
+    "observed": null,
+    "observed_reduced": null,
+    "schema": "ecl-history-closure/1",
+    "signs": [
+      -1,
+      -1
+    ],
+    "target": "reduced"
+  },
+  {
+    "base_certificate": {
+      "certificate_hash": "4f8fa0e40e8208ef1ee40afd676539f64fe73a8f76ccd51966bc7471ba88198d",
+      "classification": "COMMIT",
+      "closure_before_commit": true,
+      "component_pass": {
+        "max_normalized_defect": true,
+        "phase_lock_rms": true,
+        "rupture_rms": true,
+        "rupture_supremum": true,
+        "topology_mismatch": true
+      },
+      "limitations": [
+        "Metrics are defined by this repository and require external validation for broader claims.",
+        "The certificate hash is a content fingerprint, not a digital signature or trusted timestamp.",
+        "Passing thresholds does not establish physical validity, safety, legal priority, or production readiness."
+      ],
+      "metrics": {
+        "closure_defect_l2": 0.0,
+        "closure_defect_rms": 0.0,
+        "error_vector": {
+          "normalized_closure_defect": 0.0,
+          "phase_lock_residual": 0.0,
+          "seam_rupture_rms": 0.0,
+          "seam_rupture_supremum": 0.0,
+          "topology_mismatch": 0.0
+        },
+        "expected_winding": 0,
+        "max_normalized_defect": 0.0,
+        "observed_winding": 0,
+        "orientation_mismatch_rate": 0.0,
+        "phase_lock_rms": 0.0,
+        "rupture_rms": 0.0,
+        "rupture_supremum": 0.0,
+        "sample_count": 5,
+        "topology_mismatch": 0.0,
+        "winding_mismatch": 0
+      },
+      "object": "ECL Advanced Closure Certificate",
+      "rule": "closure-before-commit",
+      "sample_digest": "029d98005bcf729e48b8cfe5d3c2bc6a05de644116535098451e6ab8bdbd1c6d",
+      "thresholds": {
+        "hold_multiplier": 1.5,
+        "max_normalized_defect": 0.05,
+        "phase_lock_rms": 0.05,
+        "rupture_rms": 0.025,
+        "rupture_supremum": 0.05,
+        "topology_mismatch": 0.0
+      },
+      "version": "0.2.0"
+    },
+    "certificate_hash": "d66c5512bb7a6922842e8c00328295b38e14553aa908acabf0077ad4d78028f5",
+    "classification": "COMMIT",
+    "closure_before_commit": true,
+    "expected": [
+      1,
+      2,
+      -1,
+      -2
+    ],
+    "expected_reduced": [
+      1,
+      2,
+      -1,
+      -2
+    ],
+    "history_status": "MATCH",
+    "observed": [
+      1,
+      2,
+      -1,
+      -2,
+      1,
+      -1
+    ],
+    "observed_reduced": [
+      1,
+      2,
+      -1,
+      -2
+    ],
+    "schema": "ecl-history-closure/1",
+    "signs": [
+      -1,
+      -1
+    ],
+    "target": "reduced"
+  },
+  {
+    "base_certificate": {
+      "certificate_hash": "4f8fa0e40e8208ef1ee40afd676539f64fe73a8f76ccd51966bc7471ba88198d",
+      "classification": "COMMIT",
+      "closure_before_commit": true,
+      "component_pass": {
+        "max_normalized_defect": true,
+        "phase_lock_rms": true,
+        "rupture_rms": true,
+        "rupture_supremum": true,
+        "topology_mismatch": true
+      },
+      "limitations": [
+        "Metrics are defined by this repository and require external validation for broader claims.",
+        "The certificate hash is a content fingerprint, not a digital signature or trusted timestamp.",
+        "Passing thresholds does not establish physical validity, safety, legal priority, or production readiness."
+      ],
+      "metrics": {
+        "closure_defect_l2": 0.0,
+        "closure_defect_rms": 0.0,
+        "error_vector": {
+          "normalized_closure_defect": 0.0,
+          "phase_lock_residual": 0.0,
+          "seam_rupture_rms": 0.0,
+          "seam_rupture_supremum": 0.0,
+          "topology_mismatch": 0.0
+        },
+        "expected_winding": 0,
+        "max_normalized_defect": 0.0,
+        "observed_winding": 0,
+        "orientation_mismatch_rate": 0.0,
+        "phase_lock_rms": 0.0,
+        "rupture_rms": 0.0,
+        "rupture_supremum": 0.0,
+        "sample_count": 5,
+        "topology_mismatch": 0.0,
+        "winding_mismatch": 0
+      },
+      "object": "ECL Advanced Closure Certificate",
+      "rule": "closure-before-commit",
+      "sample_digest": "029d98005bcf729e48b8cfe5d3c2bc6a05de644116535098451e6ab8bdbd1c6d",
+      "thresholds": {
+        "hold_multiplier": 1.5,
+        "max_normalized_defect": 0.05,
+        "phase_lock_rms": 0.05,
+        "rupture_rms": 0.025,
+        "rupture_supremum": 0.05,
+        "topology_mismatch": 0.0
+      },
+      "version": "0.2.0"
+    },
+    "certificate_hash": "eb034de08815870102010147395de5a259a5e4a0d078d1de85f08e1a57c38038",
+    "classification": "REJECT",
+    "closure_before_commit": false,
+    "expected": [
+      1,
+      2,
+      -1,
+      -2
+    ],
+    "expected_reduced": [
+      1,
+      2,
+      -1,
+      -2
+    ],
+    "history_status": "ORDER_MISMATCH",
+    "observed": [
+      1,
+      2,
+      -1,
+      -2,
+      1,
+      -1
+    ],
+    "observed_reduced": [
+      1,
+      2,
+      -1,
+      -2
+    ],
+    "schema": "ecl-history-closure/1",
+    "signs": [
+      -1,
+      -1
+    ],
+    "target": "literal"
+  }
+]
